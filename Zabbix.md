@@ -3,7 +3,7 @@ Zabbix <br>
 
 Cursos<br>
 
-[Zabbix Básico.](https://www.youtube.com/watch?v=qZ_J_a2lJHs&list=PLRuyhfRgzSIlgaIxtJAFIs7rXe7ZRWFOp&index=1)<br>
+[Zabbix Básico.](https://www.youtube.com/watch?v=qZ_J_a2lJHs&list=PLRuyhfRgzSIlgaIxtJAFIs7rXe7ZRWFOp&index=1) - Aula 01 : 20:00<br>
 
 Veja a lista de favoritos na Udemy.
 
