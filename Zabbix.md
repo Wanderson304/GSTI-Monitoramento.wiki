@@ -11,5 +11,5 @@ Cursos<br>
 
 1 - [Instalando Zabix - Ubuntu 16](https://tecadmin.net/install-zabbix-on-ubuntu/)<br>
 2 - [Instalando Zabix - CentOS](https://tecadmin.net/install-zabbix-network-monitoring-on-centos-rhel-and-fedora/)<br>
-3 -0 [Recuperar senha](https://jorgepretel.com.br/2016/04/reset-na-senha-admin-do-zabbix/)
+3 - [Recuperar senha](https://jorgepretel.com.br/2016/04/reset-na-senha-admin-do-zabbix/)  <br>
 4 - [Zabbix: construindo um ambiente de monitoramento ](https://www.udemy.com/course/curso-zabbix/) <br>
