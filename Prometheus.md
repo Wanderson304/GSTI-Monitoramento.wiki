@@ -11,6 +11,9 @@
 [Como monitorar seu Kubernetes com Prometheus](https://www.youtube.com/watch?v=I16rbYe7ULg) <br>
 [Prometheus Alert Manager + Abertura das Matrículas](https://www.youtube.com/watch?v=UB4nyhsQI7c) <br>
 
+[Prometheus e Grafana Monitoramento em Nuvem passo-a-passo](https://www.udemy.com/course/prometheus-e-grafana-monitoramento-em-nuvem-passo-a-passo/) <br>
+[Monitoramento de aplicações com Prometheus e Grafana](https://www.udemy.com/course/monitorando-aplicacoes-com-prometheus-e-grafana/) <br>
+
 **Outros**
 
 []() <br>
