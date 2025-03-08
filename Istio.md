@@ -4,6 +4,8 @@
 [Doc Geral](https://istio.io/latest/docs/) <br>
 [Doc técnica](https://istio.io/latest/docs/overview/what-is-istio/) <br>
 
+Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/Istio) <br>
+
 [O QUE É SERVICE MESH? | DROPS](https://www.youtube.com/watch?v=Dat4E6NDkbA) <br>
 [Tudo sobre o Istio — Introdução à malha de serviço (service mesh) na prática](https://devgo-tech.medium.com/tudo-sobre-o-istio-introdu%C3%A7%C3%A3o-%C3%A0-malha-de-servi%C3%A7o-service-mesh-na-pr%C3%A1tica-1e2476c2f6b8) <br>
 [Descomplicando o Istio](https://www.youtube.com/watch?v=Qk7FFBby43U) <br>
