@@ -12,3 +12,6 @@ Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/Ist
 [Intensivão Microsserviços - Aula 4 (Istio / Service Mesh)](https://www.youtube.com/watch?v=2dHEEle6mUE) <br>
 [Microsserviços com Service Mesh: Kubernetes e Istio](https://www.youtube.com/watch?v=O0m02aLBHrQ) <br>
 [Trabalhando Deploy, Observabilidade com Istio e Kiali](https://www.youtube.com/watch?v=LWRUOomEHPs) <br>
+
+[Istio: Utilizando Service Mesh em um ambiente Kubernetes](https://www.udemy.com/course/istio-utilizando-servicemesh-em-um-ambiente-kubernetes/?srsltid=AfmBOorX8_7d4D_SKKh1cq5nOVnBDTwpPWo9QezGX1D5n1yDEuMry9iq) <br>
+[Istio Hands-On for Kubernetes](https://www.udemy.com/course/istio-hands-on-for-kubernetes/?couponCode=2021PM25) <br>
