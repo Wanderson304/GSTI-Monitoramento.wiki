@@ -15,3 +15,5 @@ Associado a [DevOps-Geral](https://github.com/Wanderson304/DevOps-Geral/wiki/Ist
 
 [Istio: Utilizando Service Mesh em um ambiente Kubernetes](https://www.udemy.com/course/istio-utilizando-servicemesh-em-um-ambiente-kubernetes/?srsltid=AfmBOorX8_7d4D_SKKh1cq5nOVnBDTwpPWo9QezGX1D5n1yDEuMry9iq) <br>
 [Istio Hands-On for Kubernetes](https://www.udemy.com/course/istio-hands-on-for-kubernetes/?couponCode=2021PM25) <br>
+
+Siga para [DevOps-Geral/Open Telemetry](https://github.com/Wanderson304/DevOps-Geral/wiki/Open-Telemetry) <br>
